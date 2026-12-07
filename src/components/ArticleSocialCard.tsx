@@ -1,7 +1,11 @@
 import { type Article } from '@/lib/mdx'
+import { IronmanSeriesSocialCard } from '@/components/IronmanSeriesSocialCard'
 
 // Rendered to PNG by next/og; keep styles within Satori's flexbox subset.
 export function ArticleSocialCard({ article }: { article: Article }) {
+  if (article.series === 'road-to-ironman') {
+    return <IronmanSeriesSocialCard article={article} />
+  }
   const titleSize =
     article.title.length > 130 ? 46 : article.title.length > 85 ? 56 : 68
   return (

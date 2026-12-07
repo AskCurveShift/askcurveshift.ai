@@ -6,9 +6,11 @@ import { GrayscaleTransitionImage } from '@/components/GrayscaleTransitionImage'
 import { ExploitSuccessChart } from '@/components/ExploitSuccessChart'
 import { StatList, StatListItem } from '@/components/StatList'
 import { SafeguardRefusalChart } from '@/components/SafeguardRefusalChart'
+import { TreadmillConsoleFigure } from '@/components/TreadmillConsoleFigure'
 import { TagList, TagListItem } from '@/components/TagList'
 
 export const MDXComponents = {
+  TreadmillConsoleFigure,
   ExploitSuccessChart,
   SafeguardRefusalChart,
   Blockquote({

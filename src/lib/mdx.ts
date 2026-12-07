@@ -7,6 +7,7 @@ export interface Article {
   title: string
   description: string
   topic: string
+  series?: string
   readingTime?: number
   author?: {
     name: string
