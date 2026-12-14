@@ -7,6 +7,7 @@ import { Container } from '@/components/Container'
 
 const links = [
   { href: '/', label: 'Blog' },
+  { href: '/curve-shift/', label: 'Curve Shift AI' },
   { href: '/about/', label: 'About' },
 ]
 
@@ -31,7 +32,7 @@ export function SiteHeader() {
         </Link>
         <nav
           aria-label="Main navigation"
-          className="studio-header-nav flex items-center gap-6 self-end sm:self-auto"
+          className="studio-header-nav flex items-center gap-3 self-end sm:gap-5 sm:self-auto"
         >
           {links.map(({ href, label }) => {
             const current =
@@ -39,7 +40,7 @@ export function SiteHeader() {
                 ? pathname === '/' ||
                   pathname === '/blog' ||
                   pathname.startsWith('/blog/')
-                : pathname === '/about' || pathname.startsWith('/about/')
+                : pathname === href.slice(0, -1) || pathname.startsWith(href)
             return (
               <Link
                 key={href}
